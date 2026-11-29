@@ -10,4 +10,4 @@
 
 | Most Used Languages | Activity Graph |
 |---------------------|----------------|
-| <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrThantdgaf&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"> | <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrThantdgaf&bg_color=0D1117&color=C9D1D9&line=7AA2F7&point=BB9AF7&area=true&hide_border=true" height="180px"> |
+| <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrThantdgaf&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"> | <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MrThantdgaf&bg_color=0D1117&color=C9D1D9&line=7AA2F7&point=BB9AF7&area=true&hide_border=true" height="180px"> |
